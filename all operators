@@ -1,0 +1,40 @@
+
+#include <stdio.h>
+
+int main()
+{
+    int a = 10, b = 5;
+
+    // Arithmetic operators
+    printf("Addition = %d\n", a + b);
+    printf("Subtraction = %d\n", a - b);
+    printf("Multiplication = %d\n", a * b);
+    printf("Division = %d\n", a / b);
+    printf("Modulus = %d\n", a % b);
+
+    // Relational operators
+    printf("Equal = %d\n", a == b);
+    printf("Greater = %d\n", a > b);
+
+    // Logical operators
+    printf("Logical AND = %d\n", a > 5 && b < 10);
+    printf("Logical OR = %d\n", a > 15 || b < 10);
+    printf("Logical NOT = %d\n", !(a == b));
+
+    // Assignment operator
+    a += 5;
+    printf("Assignment = %d\n", a);
+
+    // Increment and Decrement
+    a++;
+    printf("Increment = %d\n", a);
+
+    a--;
+    printf("Decrement = %d\n", a);
+
+    // Conditional operator
+    int max = (a > b) ? a : b;
+    printf("Maximum = %d\n", max);
+
+    return 0;
+}
